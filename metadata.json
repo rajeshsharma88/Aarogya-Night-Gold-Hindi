@@ -1,0 +1,6 @@
+{
+  "name": "Aarogya Night Gold",
+  "description": "Premium Ayurvedic male wellness landing page supporting strength, daily energy, stamina, and vitality naturally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
